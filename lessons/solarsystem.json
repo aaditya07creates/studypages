@@ -1,0 +1,122 @@
+{
+"blocks": [
+{
+"type": "heading",
+"text": "Exploring the Solar System"
+},
+{
+"type": "paragraph",
+"text": "The Solar System is a fascinating collection of celestial bodies, including the Sun, planets, moons, and other objects like asteroids and comets. Understanding its structure can help us appreciate the scale and complexity of our cosmic neighborhood."
+},
+{
+"type": "callout",
+"callout_type": "info",
+"text": "The Sun is the largest object in the Solar System, accounting for over 99% of its total mass!"
+},
+{
+"type": "subheading",
+"text": "Planets of the Solar System"
+},
+{
+"type": "comparison",
+"left": {
+"title": "Earth",
+"points": [
+"Size: 12,742 km in diameter",
+"Distance from Sun: 150 million km",
+"Moons: 1 (Moon)",
+"Temperature: -88°C to 58°C"
+]
+},
+"right": {
+"title": "Jupiter",
+"points": [
+"Size: 139,820 km in diameter",
+"Distance from Sun: 778 million km",
+"Moons: 79 (including Ganymede, the largest moon in the Solar System)",
+"Temperature: -108°C"
+]
+}
+},
+{
+"type": "callout",
+"callout_type": "warning",
+"text": "Common mistake: Don’t confuse size with distance. Jupiter is much larger than Earth, but it’s also much farther from the Sun."
+},
+{
+"type": "keypoints",
+"points": [
+"Planets are classified as terrestrial (rocky) or gas giants.",
+"The inner planets (Mercury, Venus, Earth, Mars) are rocky, while the outer planets (Jupiter, Saturn, Uranus, Neptune) are gas giants."
+]
+},
+{
+"type": "subheading",
+"text": "The Discovery of Planets"
+},
+{
+"type": "timeline",
+"title": "Key Discovery Milestones",
+"events": [
+{"year": "1610", "event": "Galileo observes Jupiter’s moons."},
+{"year": "1781", "event": "Uranus discovered by William Herschel."},
+{"year": "1930", "event": "Pluto discovered by Clyde Tombaugh."},
+{"year": "2006", "event": "Pluto reclassified as a dwarf planet."}
+]
+},
+{
+"type": "subheading",
+"text": "Interesting Facts About Planets"
+},
+{
+"type": "image",
+"url": "https://example.com/solar-system-diagram.jpg",
+"caption": "A simple diagram of the Solar System showing the planets and their positions relative to the Sun."
+},
+{
+"type": "callout",
+"callout_type": "tip",
+"text": "Pro tip: To remember the order of the planets, use the mnemonic: 'My Very Educated Mother Just Served Us Nachos!'"
+},
+{
+"type": "example",
+"input": "What is the largest planet in the Solar System?",
+"output": "Jupiter is the largest planet with a diameter of about 139,820 km."
+},
+{
+"type": "example",
+"input": "How can we determine the size of planets?",
+"output": "Scientists use telescopes and space missions to measure the size of planets based on their apparent size and distance from Earth."
+},
+{
+"type": "subheading",
+"text": "Test Your Knowledge"
+},
+{
+"type": "mcq",
+"question": "Which planet is the largest?",
+"options": ["Earth", "Jupiter", "Saturn", "Mars"],
+"answer": 1
+},
+{
+"type": "mcq",
+"question": "What is the primary difference between the inner and outer planets?",
+"options": ["Inner planets are larger", "Outer planets are smaller", "Inner planets are rocky", "Outer planets are rocky"],
+"answer": 2
+},
+{
+"type": "callout",
+"callout_type": "success",
+"text": "Great job! You now have a solid understanding of the Solar System’s planets."
+},
+{
+"type": "quote",
+"text": "The important achievement of Apollo was that it led us to discover our true place in the universe.",
+"author": "Buzz Aldrin"
+},
+{
+"type": "summary",
+"text": "In this lesson, you learned about the planets of the Solar System, their characteristics, discoveries, and fun facts. You also tested your knowledge and explored key milestones in planetary discovery."
+}
+]
+}

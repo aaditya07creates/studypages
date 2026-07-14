@@ -1,0 +1,186 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Sustainable Energy: Powering a Greener Future"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sustainable energy refers to energy that meets the needs of the present without compromising the ability of future generations to meet their own needs. It primarily comes from renewable sources that are naturally replenished, such as sunlight, wind, rain, tides, waves, and geothermal heat, ensuring a minimal environmental impact."
+    },
+    {
+      "type": "callout",
+      "callout_type": "info",
+      "text": "The global shift towards sustainable energy is crucial for combating climate change, reducing air pollution, and fostering long-term energy security for all nations."
+    },
+    {
+      "type": "subheading",
+      "text": "Defining Sustainable Energy Sources"
+    },
+    {
+      "type": "comparison",
+      "left": {
+        "title": "Sustainable (Renewable) Energy",
+        "points": [
+          "Sources that replenish naturally over a human timescale.",
+          "Minimal or zero greenhouse gas emissions during operation.",
+          "Reduces reliance on finite fossil fuels.",
+          "Examples: Solar, Wind, Hydroelectric, Geothermal, Biomass."
+        ]
+      },
+      "right": {
+        "title": "Non-Sustainable (Non-Renewable) Energy",
+        "points": [
+          "Sources that are finite and deplete over time.",
+          "Significant greenhouse gas emissions and pollution.",
+          "Contributes to climate change and environmental degradation.",
+          "Examples: Coal, Oil, Natural Gas, Nuclear (uranium is finite)."
+        ]
+      }
+    },
+    {
+      "type": "keypoints",
+      "points": [
+        "**Solar Energy:** Harnessing sunlight using photovoltaic (PV) panels or concentrated solar power (CSP) systems.",
+        "**Wind Energy:** Converting wind's kinetic energy into electricity using wind turbines.",
+        "**Hydroelectric Power:** Generating electricity from the flow of water, typically by damming rivers.",
+        "**Geothermal Energy:** Utilizing heat from the Earth's interior for electricity generation or direct heating.",
+        "**Biomass Energy:** Energy derived from organic matter (plants, animal waste) through combustion or conversion processes."
+      ]
+    },
+    {
+      "type": "callout",
+      "callout_type": "tip",
+      "text": "Remember: The key characteristic of a sustainable energy source is its ability to replenish itself naturally and its minimal long-term environmental footprint."
+    },
+    {
+      "type": "subheading",
+      "text": "The Dual Sides of Green Power: Benefits and Challenges"
+    },
+    {
+      "type": "table",
+      "title": "Benefits vs. Challenges of Sustainable Energy",
+      "headers": [
+        "Aspect",
+        "Benefits",
+        "Challenges"
+      ],
+      "rows": [
+        [
+          "Environmental",
+          "Reduced greenhouse gas emissions, less air/water pollution, mitigated climate change.",
+          "Habitat disruption during construction, material sourcing, waste disposal (e.g., solar panels)."
+        ],
+        [
+          "Economic",
+          "Job creation, stable energy costs, energy independence, reduced fuel imports.",
+          "High upfront investment costs, intermittency requiring storage solutions, grid integration complexities."
+        ],
+        [
+          "Social",
+          "Improved public health, increased energy access, community empowerment.",
+          "NIMBYism (Not In My Backyard) for large projects, land use conflicts, visual impact."
+        ]
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "Projected Global Renewable Energy Capacity Growth (2020-2025)",
+      "data": [
+        {
+          "label": "2020",
+          "value": 2800
+        },
+        {
+          "label": "2021",
+          "value": 3050
+        },
+        {
+          "label": "2022",
+          "value": 3350
+        },
+        {
+          "label": "2023",
+          "value": 3700
+        },
+        {
+          "label": "2024",
+          "value": 4100
+        },
+        {
+          "label": "2025",
+          "value": 4500
+        }
+      ],
+      "chart_type": "bar",
+      "x_axis_label": "Year",
+      "y_axis_label": "Capacity (GW)"
+    },
+    {
+      "type": "quote",
+      "text": "The Stone Age did not end for lack of stone, and the Oil Age will end long before the world runs out of oil. It will end because we will have found a better way.",
+      "author": "Sheikh Ahmed Zaki Yamani"
+    },
+    {
+      "type": "subheading",
+      "text": "Sustainable Energy in Action"
+    },
+    {
+      "type": "example",
+      "input": "A homeowner wants to reduce their electricity bill and carbon footprint. What sustainable energy solution can they implement?",
+      "output": "They can install a **rooftop solar photovoltaic (PV) system**. Solar panels convert sunlight directly into electricity, which can power their home, send excess back to the grid, or be stored in batteries for nighttime use. This significantly reduces reliance on grid electricity generated from fossil fuels."
+    },
+    {
+      "type": "example",
+      "input": "How does a large-scale wind farm contribute to sustainable energy generation?",
+      "output": "A **wind farm** consists of multiple wind turbines strategically placed in windy areas (onshore or offshore). As wind passes over the turbine blades, it causes them to rotate, which in turn drives a generator to produce electricity. This clean electricity is then fed into the national grid, powering thousands of homes and businesses without producing greenhouse gas emissions."
+    },
+    {
+      "type": "callout",
+      "callout_type": "warning",
+      "text": "Integrating intermittent renewable sources like solar and wind into existing power grids requires advanced grid management, energy storage solutions (like large-scale batteries), and smart grid technologies to maintain stability and reliability."
+    },
+    {
+      "type": "subheading",
+      "text": "Test Your Sustainable Energy Smarts"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following is NOT considered a sustainable energy source?",
+      "options": [
+        "Geothermal energy",
+        "Natural gas",
+        "Wind power",
+        "Hydroelectric power"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "question": "A major economic benefit of sustainable energy is:",
+      "options": [
+        "Increased reliance on imported fuels",
+        "Stable and predictable energy costs over the long term",
+        "Rapid depletion of natural resources",
+        "Higher greenhouse gas emissions"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "question": "What is a common challenge associated with large-scale solar and wind energy deployment?",
+      "options": [
+        "They produce too much energy, overwhelming the grid.",
+        "Their energy output is intermittent and depends on weather conditions.",
+        "They are extremely noisy and disrupt urban areas.",
+        "The technology is not yet developed enough for practical use."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "callout",
+      "callout_type": "success",
+      "text": "You've successfully explored the core concepts, benefits, challenges, and applications of sustainable energy! Your understanding of these topics is vital for building a greener, more resilient future."
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Complete StudyPages Feature Showcase 2.0"
+    },
+    {
+      "type": "paragraph",
+      "text": "Welcome to the **updated comprehensive demonstration** of all StudyPages features! This lesson showcases every visual element, including the new YouTube previews, improved charts, and dynamic image sizing."
+    },
+
+    {
+      "type": "subheading",
+      "text": "Basic Content Types"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a **standard paragraph** with markdown formatting. You can use *italic text*, **bold text**, and `inline code` to emphasize different parts of your content. Paragraphs are perfect for explanatory text and detailed descriptions."
+    },
+    {
+      "type": "keypoints",
+      "points": [
+        "Key points help break down complex information into digestible bullet points",
+        "Each point should be a complete thought or concept",
+        "Use 3-5 points per card for optimal readability",
+        "Points can include important facts, definitions, or principles"
+      ]
+    },
+
+    {
+      "type": "subheading",
+      "text": "Interactive Learning"
+    },
+    {
+      "type": "example",
+      "input": "Calculate the area of a rectangle with length 8 meters and width 5 meters.",
+      "output": "To find the area of a rectangle, we use the formula: Area = length × width. Substituting our values: Area = 8m × 5m = 40 square meters. Therefore, the area is 40m²."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the capital of France?",
+      "options": [
+        "London",
+        "Paris",
+        "Berlin",
+        "Madrid"
+      ],
+      "answer": 1,
+      "explanation": "Paris is the capital and most populous city of France. It has been the country's capital since 987 AD and is located in the north-central part of the country along the Seine River."
+    },
+    {
+      "type": "mcq",
+      "question": "Which programming paradigm does Python primarily support?",
+      "options": [
+        "Only procedural",
+        "Only object-oriented",
+        "Multi-paradigm (supports multiple styles)",
+        "Only functional"
+      ],
+      "answer": 2,
+      "explanation": "Python is a multi-paradigm language, meaning it supports multiple programming styles including procedural, object-oriented, and functional programming. This flexibility makes it versatile for different types of projects and allows developers to choose the best approach for their specific needs."
+    },
+
+    {
+      "type": "subheading",
+      "text": "NEW: YouTube Video Integration"
+    },
+    {
+      "type": "callout",
+      "callout_type": "info",
+      "text": "YouTube videos now display with full thumbnail previews! Click the thumbnail or button to watch."
+    },
+    {
+      "type": "link",
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "label": "Classic Internet Culture: Rick Astley - Never Gonna Give You Up"
+    },
+    {
+      "type": "link",
+      "url": "https://www.youtube.com/watch?v=9bZkp7q19f0",
+      "label": "Learn Python in One Video - Programming Tutorial"
+    },
+
+    {
+      "type": "subheading",
+      "text": "Regular Website Links"
+    },
+    {
+      "type": "callout",
+      "callout_type": "tip",
+      "text": "Regular links (non-YouTube) display with a link icon and are distinguished from video content."
+    },
+    {
+      "type": "link",
+      "url": "https://www.python.org",
+      "label": "Official Python Documentation"
+    },
+    {
+      "type": "link",
+      "url": "https://github.com",
+      "label": "GitHub - Where Software is Built"
+    },
+
+    {
+      "type": "subheading",
+      "text": "Visual Callout Types"
+    },
+    {
+      "type": "callout",
+      "callout_type": "info",
+      "text": "Info callouts are perfect for additional context, definitions, or background information that enhances understanding."
+    },
+    {
+      "type": "callout",
+      "callout_type": "warning",
+      "text": "Warning callouts grab attention! Use these for common mistakes, pitfalls to avoid, or critical information students need to remember."
+    },
+    {
+      "type": "callout",
+      "callout_type": "success",
+      "text": "Success callouts celebrate achievements! Use these for confirmations, correct answers, or positive reinforcement when students complete tasks."
+    },
+    {
+      "type": "callout",
+      "callout_type": "tip",
+      "text": "Tip callouts provide helpful suggestions! Use these for study tips, mnemonics, shortcuts, or professional advice that makes learning easier."
+    },
+
+    {
+      "type": "subheading",
+      "text": "NEW: Improved Data Visualization"
+    },
+    {
+      "type": "callout",
+      "callout_type": "success",
+      "text": "Charts now have perfect alignment! Bar charts use fixed-width columns and we've added line charts for trend visualization."
+    },
+    {
+      "type": "table",
+      "title": "Comparison of Programming Languages",
+      "headers": ["Language", "Year", "Primary Use", "Difficulty"],
+      "rows": [
+        ["Python", "1991", "Data Science, Web", "Beginner"],
+        ["JavaScript", "1995", "Web Development", "Beginner"],
+        ["Java", "1995", "Enterprise Apps", "Intermediate"],
+        ["C++", "1985", "Systems Programming", "Advanced"],
+        ["Rust", "2010", "Systems Programming", "Advanced"]
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "Student Performance by Subject (Bar Chart)",
+      "chart_type": "bar",
+      "data": [
+        {"label": "Mathematics", "value": 85},
+        {"label": "Science", "value": 92},
+        {"label": "History", "value": 78},
+        {"label": "English", "value": 88},
+        {"label": "Art", "value": 95}
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "Revenue Growth Over Time (Line Chart)",
+      "chart_type": "line",
+      "data": [
+        {"label": "Jan", "value": 100},
+        {"label": "Feb", "value": 120},
+        {"label": "Mar", "value": 145},
+        {"label": "Apr", "value": 135},
+        {"label": "May", "value": 160},
+        {"label": "Jun", "value": 180}
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "Market Share Comparison (Bar Chart)",
+      "chart_type": "bar",
+      "data": [
+        {"label": "Company Alpha", "value": 45},
+        {"label": "Company Beta", "value": 30},
+        {"label": "Company Gamma", "value": 15},
+        {"label": "Others", "value": 10}
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "Programming Language Popularity (Pie Chart)",
+      "chart_type": "pie",
+      "data": [
+        {"label": "Python", "value": 35},
+        {"label": "JavaScript", "value": 25},
+        {"label": "Java", "value": 20},
+        {"label": "C++", "value": 10},
+        {"label": "Others", "value": 10}
+      ]
+    },
+
+    {
+      "type": "subheading",
+      "text": "NEW: Dynamic Image Sizing"
+    },
+    {
+      "type": "callout",
+      "callout_type": "info",
+      "text": "Images now automatically scale to fit perfectly while maintaining aspect ratio. Maximum width: 660px."
+    },
+    {
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1200px-Python-logo-notext.svg.png",
+      "caption": "The Python programming language logo - properly sized and centered"
+    },
+    {
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png",
+      "caption": "JavaScript logo - demonstrates dynamic scaling for different image sizes"
+    },
+
+    {
+      "type": "subheading",
+      "text": "Historical Timeline"
+    },
+    {
+      "type": "timeline",
+      "title": "Evolution of Computing",
+      "events": [
+        {
+          "year": "1936",
+          "event": "Alan Turing publishes paper on the Turing Machine, laying theoretical foundation for computers"
+        },
+        {
+          "year": "1945",
+          "event": "ENIAC, the first general-purpose electronic computer, is completed"
+        },
+        {
+          "year": "1971",
+          "event": "Intel releases the 4004, the first commercial microprocessor"
+        },
+        {
+          "year": "1981",
+          "event": "IBM introduces the Personal Computer (PC), making computing accessible to homes"
+        },
+        {
+          "year": "1991",
+          "event": "Linux kernel released by Linus Torvalds, beginning the open-source revolution"
+        },
+        {
+          "year": "2007",
+          "event": "Apple releases the iPhone, revolutionizing mobile computing"
+        }
+      ]
+    },
+
+    {
+      "type": "subheading",
+      "text": "Comparative Analysis"
+    },
+    {
+      "type": "comparison",
+      "left": {
+        "title": "Traditional Learning",
+        "points": [
+          "Structured classroom environment",
+          "Face-to-face interaction with teachers",
+          "Set schedule and pace",
+          "Physical learning materials",
+          "Social learning opportunities"
+        ]
+      },
+      "right": {
+        "title": "Digital Learning",
+        "points": [
+          "Learn anywhere, anytime",
+          "Self-paced progress",
+          "Interactive multimedia content",
+          "Instant feedback and analytics",
+          "Access to global resources"
+        ]
+      }
+    },
+
+    {
+      "type": "subheading",
+      "text": "Code Examples"
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "def fibonacci(n):\n    \"\"\"Calculate the nth Fibonacci number recursively.\"\"\"\n    if n <= 1:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\n# Example usage\nfor i in range(10):\n    result = fibonacci(i)\n    print(f\"F({i}) = {result}\")"
+    },
+    {
+      "type": "code",
+      "language": "javascript",
+      "code": "// Create a class for managing student data\nclass Student {\n    constructor(name, grades) {\n        this.name = name;\n        this.grades = grades;\n    }\n    \n    getAverage() {\n        const sum = this.grades.reduce((a, b) => a + b, 0);\n        return sum / this.grades.length;\n    }\n}\n\n// Usage example\nconst student = new Student('Alice', [95, 87, 92]);\nconsole.log(`Average: ${student.getAverage()}`);"
+    },
+
+    {
+      "type": "subheading",
+      "text": "Inspiration & Summary"
+    },
+    {
+      "type": "quote",
+      "text": "Education is the most powerful weapon which you can use to change the world.",
+      "author": "Nelson Mandela"
+    },
+    {
+      "type": "quote",
+      "text": "The beautiful thing about learning is that no one can take it away from you.",
+      "author": "B.B. King"
+    },
+    {
+      "type": "callout",
+      "callout_type": "success",
+      "text": "Congratulations! You've explored all the updated features of StudyPages including YouTube previews, improved charts, and dynamic images."
+    },
+    {
+      "type": "summary",
+      "text": "This showcase demonstrated all 16 card types with NEW FEATURES: (1) YouTube videos with full thumbnail previews, (2) Regular website links with distinct styling, (3) Perfectly aligned bar charts, (4) New line charts for trend visualization, and (5) Dynamic image sizing that maintains aspect ratios. Use these tools to create engaging, visually-rich educational content!"
+    }
+  ]
+}

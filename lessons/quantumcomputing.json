@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    {"type": "heading", "text": "Introduction to Quantum Computing"},
+    {"type": "paragraph", "text": "Quantum computing is a rapidly advancing field that harnesses the principles of quantum mechanics to solve problems beyond the capabilities of classical computers. Unlike traditional bits, quantum computers use qubits that can represent both 0 and 1 simultaneously, a concept known as superposition."},
+    {"type": "callout", "callout_type": "info", "text": "Quantum computing promises to revolutionize fields such as cryptography, material science, and complex optimization problems."},
+
+    {"type": "subheading", "text": "Classical vs. Quantum Computing"},
+    {"type": "comparison", "left": {"title": "Classical Computing", "points": ["Uses bits as the basic unit of data", "Data is binary: 0 or 1", "Computation is based on logical operations"]}, "right": {"title": "Quantum Computing", "points": ["Uses qubits, which can be in superposition", "Data can represent 0 and 1 at the same time", "Computation utilizes quantum entanglement and interference"]}},
+    {"type": "callout", "callout_type": "warning", "text": "Common misconception: Quantum computers do not replace classical computers. They are best suited for specific types of problems."},
+    {"type": "table", "title": "Classical vs Quantum Computing", "headers": ["Aspect", "Classical", "Quantum"], "rows": [["Data Representation", "Binary (0 or 1)", "Qubits (0, 1, or both simultaneously)"], ["Processing", "Sequential", "Parallel (quantum superposition)"], ["Speed", "Limited by hardware", "Can exponentially speed up certain algorithms"]]},
+
+    {"type": "subheading", "text": "History of Quantum Computing"},
+    {"type": "timeline", "title": "Key Milestones in Quantum Computing", "events": [{"year": "1980", "event": "First mention of quantum computing by physicists"}, {"year": "1994", "event": "Shor's algorithm shows quantum computing's potential in factoring large numbers"}, {"year": "2001", "event": "IBM and Stanford demonstrate first quantum algorithm on a quantum computer"}, {"year": "2019", "event": "Google achieves quantum supremacy in a specific problem"}]},
+    {"type": "callout", "callout_type": "success", "text": "Quantum computing is no longer just theoretical; real-world breakthroughs are happening rapidly!"},
+
+    {"type": "subheading", "text": "Core Concepts in Quantum Computing"},
+    {"type": "paragraph", "text": "At the heart of quantum computing are two fundamental principles: **superposition** and **entanglement**. Superposition allows qubits to be in multiple states simultaneously, while entanglement links qubits so the state of one qubit is dependent on another, no matter the distance."},
+    {"type": "callout", "callout_type": "tip", "text": "Think of qubits like spinning coins—they can represent both heads and tails at the same time, thanks to superposition."},
+    {"type": "example", "input": "A quantum algorithm is designed to factor large numbers.", "output": "The algorithm can explore multiple potential factorizations simultaneously, vastly speeding up the process."},
+
+    {"type": "subheading", "text": "Programming with Quantum Computers"},
+    {"type": "paragraph", "text": "Quantum programming is done using specialized languages like Qiskit, Microsoft's Q#, or Google's Cirq. These languages allow developers to define quantum gates that manipulate qubits in specific ways."},
+    {"type": "callout", "callout_type": "warning", "text": "Be mindful: Quantum computing is probabilistic. Unlike classical algorithms, results can vary each time you run a quantum program."},
+    {"type": "code", "input": "from qiskit import QuantumCircuit\nqc = QuantumCircuit(2)\nqc.h(0)\nqc.cx(0, 1)\nqc.measure_all()", "output": "This Qiskit code creates a simple quantum circuit with 2 qubits, applies a Hadamard gate on the first qubit (creating superposition), and then entangles the qubits using a CNOT gate."},
+
+    {"type": "subheading", "text": "Test Your Knowledge"},
+    {"type": "mcq", "question": "What is the main advantage of quantum computing over classical computing?", "options": ["Faster processing of all types of problems", "Faster computation of specific problems involving large datasets", "Solving unsolvable problems", "It can replace classical computers"], "answer": 1},
+    {"type": "mcq", "question": "Which of the following is a principle of quantum mechanics used in quantum computing?", "options": ["Superposition", "Relativity", "Entropy", "Duality"], "answer": 0},
+    {"type": "mcq", "question": "Which programming language is commonly used to develop quantum algorithms?", "options": ["Qiskit", "Python", "C++", "Java"], "answer": 0},
+
+    {"type": "quote", "text": "The future of computing is not classical, but quantum.", "author": "David Deutsch"},
+    {"type": "callout", "callout_type": "success", "text": "Great job! You’ve learned about the key concepts, history, and applications of quantum computing."},
+    {"type": "summary", "text": "Today, we explored quantum computing concepts, the difference from classical computing, the historical milestones, quantum algorithms, and more. You tested your understanding with interactive questions."}
+  ]
+}

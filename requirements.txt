@@ -1,0 +1,7 @@
+customtkinter
+google-generativeai
+markdown
+tkhtmlview
+pillow
+requests
+python-dotenv

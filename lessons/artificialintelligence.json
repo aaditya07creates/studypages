@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {"type": "heading", "text": "Introduction to Artificial Intelligence (AI)"},
+    {"type": "paragraph", "text": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. AI is transforming industries, from healthcare to finance, and is shaping the future of technology."},
+    {"type": "callout", "callout_type": "info", "text": "AI is not just about robots; it’s about systems that can learn from data, make decisions, and optimize processes."},
+
+    {"type": "subheading", "text": "Core Concepts of AI"},
+    {"type": "keypoints", "points": ["Machine Learning (ML)", "Neural Networks", "Natural Language Processing (NLP)", "Computer Vision"]},
+    {"type": "callout", "callout_type": "tip", "text": "Pro tip: AI is a broad field, but machine learning is one of its most powerful tools, allowing computers to 'learn' from data."},
+    {"type": "paragraph", "text": "Machine learning, a subset of AI, is all about teaching computers to recognize patterns in data and make predictions based on those patterns. Neural networks, which are inspired by the human brain, are used to simulate complex decision-making processes."},
+
+    {"type": "subheading", "text": "AI vs Human Intelligence"},
+    {"type": "comparison", "left": {"title": "Human Intelligence", "points": ["Flexible problem-solving", "Context-aware reasoning", "Emotional intelligence"]}, "right": {"title": "AI", "points": ["Specialized problem-solving", "Pattern recognition in large datasets", "No emotional intelligence"]}},
+    {"type": "callout", "callout_type": "warning", "text": "AI may outperform humans in specific tasks, but it lacks general intelligence and the ability to adapt in unstructured environments."},
+    {"type": "table", "title": "AI vs Human Intelligence", "headers": ["Aspect", "Human Intelligence", "Artificial Intelligence"], "rows": [["Learning", "Adapts to new information", "Learns from data patterns"], ["Creativity", "Innovative thinking", "Limited creativity based on data"], ["Emotion", "Emotionally driven decisions", "No emotional capacity"]]},
+
+    {"type": "subheading", "text": "Historical Development of AI"},
+    {"type": "timeline", "title": "Key Milestones in AI", "events": [{"year": "1956", "event": "Dartmouth Conference, the birth of AI as a field of study"}, {"year": "1997", "event": "IBM's Deep Blue defeats chess champion Garry Kasparov"}, {"year": "2011", "event": "IBM's Watson wins Jeopardy!"}, {"year": "2016", "event": "Google DeepMind's AlphaGo defeats the Go champion"}]},
+    {"type": "callout", "callout_type": "success", "text": "AI has made huge strides in recent years, and we are now entering an era where AI systems can outperform humans in specific tasks."},
+
+    {"type": "subheading", "text": "Applications of AI"},
+    {"type": "paragraph", "text": "AI is being applied across various industries. In healthcare, AI systems are used for diagnostic purposes. In finance, AI helps predict stock market trends. In autonomous vehicles, AI algorithms control decision-making for self-driving cars."},
+    {"type": "callout", "callout_type": "tip", "text": "AI isn't just for big companies—many startups are leveraging AI to create innovative products and services."},
+    {"type": "example", "input": "AI in healthcare is used for analyzing medical imaging data.", "output": "AI models can identify early signs of diseases such as cancer, sometimes even more accurately than human doctors."},
+
+    {"type": "subheading", "text": "AI Programming Languages"},
+    {"type": "paragraph", "text": "Programming AI systems typically involves languages like Python, R, and Lisp. Python is particularly popular due to its rich set of libraries, such as TensorFlow and PyTorch, which make building machine learning models much easier."},
+    {"type": "callout", "callout_type": "warning", "text": "Remember: While Python is widely used, it's important to understand the algorithms behind the AI systems to build effective models."},
+    {"type": "code", "input": "import tensorflow as tf\nmodel = tf.keras.Sequential([tf.keras.layers.Dense(128, activation='relu'), tf.keras.layers.Dense(10, activation='softmax')])", "output": "This simple code defines a neural network model using TensorFlow, with one hidden layer and an output layer for classification."},
+
+    {"type": "subheading", "text": "Test Your Knowledge"},
+    {"type": "mcq", "question": "Which of the following is a subset of AI?", "options": ["Machine Learning", "Blockchain", "Big Data", "Virtual Reality"], "answer": 0},
+    {"type": "mcq", "question": "What is the primary difference between AI and human intelligence?", "options": ["AI is more creative", "Human intelligence is more specialized", "AI lacks emotional intelligence", "Human intelligence is more computational"], "answer": 2},
+    {"type": "mcq", "question": "Which of the following languages is commonly used for AI development?", "options": ["Python", "JavaScript", "Ruby", "PHP"], "answer": 0},
+
+    {"type": "quote", "text": "The science of today is the technology of tomorrow.", "author": "Edward Teller"},
+    {"type": "callout", "callout_type": "success", "text": "You’ve gained a strong understanding of AI, from core concepts to real-world applications. Well done!"},
+    {"type": "summary", "text": "In this lesson, we covered the fundamentals of AI, its historical development, applications across industries, and programming aspects. You also had the chance to test your knowledge with some interactive questions."}
+  ]
+}
